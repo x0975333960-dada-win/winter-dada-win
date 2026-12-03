@@ -1,0 +1,19 @@
+{
+  "_說明": "冬令營報名選項設定檔。網站報名表與 Google 表單都從這裡讀選項。改完重新上架網站，Google 表單會在每天同步時（或按一鍵同步）自動更新。active 改成 false 就會從選項中移除（例如額滿）。label 就是表單上顯示的文字，改字等同改選項。",
+  "version": 1,
+  "updatedAt": "2026-12-03",
+  "branches": [
+    { "id": "xinshi", "label": "新市分校", "active": true },
+    { "id": "madou",  "label": "麻豆分校", "active": true },
+    { "id": "dawan",  "label": "大灣分校", "active": true }
+  ],
+  "courses": [
+    { "id": "low-a",  "label": "低年級 A｜神祕希臘",   "grades": ["一年級", "二年級"], "active": true },
+    { "id": "low-b",  "label": "低年級 B｜東方古都",   "grades": ["一年級", "二年級"], "active": true },
+    { "id": "mid-a",  "label": "中年級 A｜北歐童話",   "grades": ["三年級", "四年級"], "active": true },
+    { "id": "mid-b",  "label": "中年級 B｜日本祭典",   "grades": ["三年級", "四年級"], "active": true },
+    { "id": "high-a", "label": "高年級 A｜台灣山林傳說", "grades": ["五年級", "六年級"], "active": true },
+    { "id": "high-b", "label": "高年級 B｜桌遊設計師",  "grades": ["五年級", "六年級"], "active": true }
+  ],
+  "grades": ["一年級", "二年級", "三年級", "四年級", "五年級", "六年級"]
+}
